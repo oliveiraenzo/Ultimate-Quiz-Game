@@ -60,6 +60,27 @@ Make sure you have the following installed on your development machine:
 4.  **Open the app:**
     Scan the QR code shown in the terminal with the Expo Go app on your mobile device.
 
+## 📂 Project Structure
+
+```
+quiz-mobile-game/
+├── app/
+│   ├── assets/
+│   ├── screens/
+│   │   ├── home/
+│   │   ├── create-quiz/
+│   │   ├── play-quiz/
+│   │   └── ... (other screens)
+│   ├── services/
+│   │   ├── themes_table_database_services.js
+│   │   └── ... (other services)
+│   └── App.js
+└── README.md
+```
+
+- `app/screens`: Contains all the UI components for each screen of the application.
+- `app/services`: Includes modules for interacting with the SQLite database.
+
 ## 🤝 Contributing
 
 Contributions are welcome! If you have ideas for improvements or find any bugs, feel free to open an issue or submit a pull request.
